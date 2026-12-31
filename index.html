@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>建利英語互動複習站｜Ryle's English Hub（國中英語單字・文法・段考互動平台）</title>
+  <meta name="description" content="建利英語互動複習站（Ryle's English Hub）提供國中英語單字發音翻牌卡、國中基礎1200單字拼字練習、互動文法實驗室（方位介系詞、祈使句、can、現在進行式）與段考綜合測驗，免註冊即點即練。">
+  <meta name="keywords" content="建利英語互動複習站, Ryle's English Hub, 建利英語, Ryle英語, 南崗國中英語, 國中英語互動複習, 國中1200單字, 國中英文文法練習, 英文單字翻牌卡">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://ryleaitch.github.io/">
+
+  <!-- Open Graph for LINE / Facebook preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:url" content="https://ryleaitch.github.io/">
+  <meta property="og:title" content="建利英語互動複習站｜Ryle's English Hub">
+  <meta property="og:description" content="免註冊即點即練！國中英語單字發音翻牌、1200基礎單字拼字、互動文法實驗室與段考綜合測驗一站搞定。">
+
+  <!-- Structured Data (JSON-LD) for Google Search -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "建利英語互動複習站｜Ryle's English Hub",
+    "alternateName": ["Ryle's English Hub", "建利英語", "建利英語互動複習站"],
+    "url": "https://ryleaitch.github.io/",
+    "inLanguage": "zh-Hant",
+    "description": "專為國中生打造的免費英語互動複習平台，包含單字翻牌卡、1200單字拼字、互動文法實驗室與段考綜合測驗。",
+    "author": {
+      "@type": "Person",
+      "name": "Ryle 建利老師"
+    }
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #7c2d12;
+      --primary-dark: #5a1f0b;
+      --accent: #c2410c;
+      --accent-hover: #9a3412;
+      --accent-soft: #ffedd5;
+      --green: #00703c;
+      --green-soft: #e3f2eb;
+      --blue: #0369a1;
+      --blue-soft: #e0f2fe;
+      --amber: #d97706;
+      --amber-soft: #fef3c7;
+      --bg: #faf8f5;
+      --card: #ffffff;
+      --text: #292524;
+      --muted: #78716c;
+      --border: #e7e5e4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Noto Sans TC', 'Microsoft JhengHei', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+      color: #ffffff;
+      padding: 48px 20px 54px;
+      text-align: center;
+      border-bottom: 5px solid var(--amber);
+    }
+    .hero-inner {
+      max-width: 880px;
+      margin: 0 auto;
+    }
+    .pill {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(254, 215, 170, 0.5);
+      color: #fed7aa;
+      padding: 6px 16px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+    .hero h1 {
+      margin: 0 0 12px;
+      font-size: clamp(1.8rem, 4.5vw, 2.7rem);
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      line-height: 1.25;
+    }
+    .hero p {
+      margin: 0 auto 28px;
+      max-width: 660px;
+      font-size: 1.05rem;
+      color: #ffedd5;
+    }
+    .cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 15px 28px;
+      border-radius: 10px;
+      font-size: 1.08rem;
+      font-weight: 800;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      font-family: inherit;
+      transition: transform 0.12s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-main {
+      background: var(--amber);
+      color: #ffffff;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+    }
+    .btn-main:hover { background: #b45309; }
+    .btn-sub {
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+      border: 1.5px solid #fed7aa;
+    }
+    .btn-sub:hover { background: rgba(255, 255, 255, 0.24); }
+
+    .container {
+      max-width: 1040px;
+      margin: 34px auto 56px;
+      padding: 0 18px;
+    }
+    .section-title {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--primary);
+      margin: 0 0 16px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+      margin-bottom: 34px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-top: 5px solid var(--primary);
+      border-radius: 10px;
+      padding: 22px 20px;
+      box-shadow: 0 3px 10px rgba(124, 45, 18, 0.05);
+    }
+    .card.blue { border-top-color: var(--blue); }
+    .card.accent { border-top-color: var(--accent); }
+    .card.green { border-top-color: var(--green); }
+    .card.amber { border-top-color: var(--amber); }
+    .card-badge {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 6px;
+      font-size: 0.8rem;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+    .card.blue .card-badge { background: var(--blue-soft); color: var(--blue); }
+    .card.accent .card-badge { background: var(--accent-soft); color: var(--primary); }
+    .card.green .card-badge { background: var(--green-soft); color: var(--green); }
+    .card.amber .card-badge { background: var(--amber-soft); color: #92400e; }
+    .card h2 {
+      margin: 0 0 8px;
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--text);
+    }
+    .card p {
+      margin: 0;
+      font-size: 0.93rem;
+      color: var(--muted);
+    }
+
+    .embed-box {
+      background: #ffffff;
+      border: 1.5px solid #fed7aa;
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 32px;
+      text-align: center;
+    }
+    .embed-box p {
+      margin: 0 0 14px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .btn-embed {
+      background: var(--accent);
+      color: #ffffff;
+      padding: 11px 22px;
+      font-size: 0.96rem;
+    }
+    .btn-embed:hover { background: var(--accent-hover); }
+    #live-frame-wrap {
+      display: none;
+      margin-top: 16px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      height: 78vh;
+      min-height: 540px;
+    }
+    #live-frame {
+      width: 100%;
+      height: 100%;
+      border: none;
+      background: #ffffff;
+    }
+
+    .quick-links {
+      background: #fffbeb;
+      border: 1.5px solid #fcd34d;
+      border-radius: 12px;
+      padding: 20px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    .quick-links h3 {
+      margin: 0 0 4px;
+      color: #78350f;
+      font-size: 1.05rem;
+    }
+    .quick-links p {
+      margin: 0;
+      color: #92400e;
+      font-size: 0.9rem;
+    }
+    .quick-links a {
+      color: var(--primary);
+      font-weight: 800;
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      padding: 22px 16px 34px;
+      color: var(--muted);
+      font-size: 0.86rem;
+      border-top: 1px solid var(--border);
+    }
+    footer a { color: var(--primary); text-decoration: none; font-weight: 700; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="pill">📚 國中英語自主學習與課堂互動平台</div>
+      <h1>Ryle's English Hub｜建利英語互動複習站</h1>
+      <p>免註冊、手機與平板即點即練！整合國中英語單字語音翻牌卡、基礎 1200 單字拼字練習、互動文法實驗室與段考綜合測驗，陪你把英文觀念一次練熟。</p>
+      <div class="cta-group">
+        <a class="btn btn-main" href="https://script.google.com/macros/s/AKfycbzHgBux3kTjUCZxENLgnDofyH0QBEH1ykQNt8fhlqcvl5Vae_OygtpP65BtM-7IobaF/exec">
+          🚀 立即進入互動複習站（全部單元）
+        </a>
+        <a class="btn btn-sub" href="https://sites.google.com/view/jianlienglishclass" target="_blank" rel="noopener">
+          🏫 前往建利英語課程首頁（Google Sites）
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2 class="section-title">✨ 平台核心學習模組</h2>
+    <div class="grid">
+      <article class="card blue">
+        <span class="card-badge">單字複習</span>
+        <h2>3D 語音翻牌卡與單字闖關</h2>
+        <p>結合英文語音朗讀（單字與例句皆可聽）、翻牌記憶、配對挑戰與詞性分類，讓單字從「聽音辨義」到「熟記應用」一次完成。</p>
+      </article>
+      <article class="card accent">
+        <span class="card-badge">文法互動</span>
+        <h2>視覺化文法實驗室與錯因診斷</h2>
+        <p>針對方位介系詞、祈使句、can 句型與現在進行式 V-ing 拼字變化設計即時互動實驗室，答錯即時指出規則盲點。</p>
+      </article>
+      <article class="card green">
+        <span class="card-badge">1200 單字</span>
+        <h2>國中基礎 1200 單字互動與拼字</h2>
+        <p>收錄國中會考核心字彙，支援字母方塊拼字、難度與詞性篩選、已精熟與待複習自動分流，從七年級累積到九年級。</p>
+      </article>
+      <article class="card amber">
+        <span class="card-badge">綜合測驗</span>
+        <h2>段考雙模式測驗與進度追蹤</h2>
+        <p>支援「即時練習」與「模擬小考」雙模式切換、一鍵只看錯題，並自動記錄複習打勾進度與匯出學習成績單。</p>
+      </article>
+    </div>
+
+    <section class="embed-box" aria-label="本頁直接預覽互動複習站">
+      <p>課堂投影或快速操作時，可直接點上方黃色按鈕全螢幕開啟，或點下方按鈕直接在本頁展開複習站：</p>
+      <button type="button" class="btn btn-embed" id="toggle-embed-btn" onclick="toggleEmbeddedHub()">🖥️ 在本頁直接展開複習站</button>
+      <div id="live-frame-wrap">
+        <iframe id="live-frame" title="建利英語互動複習站" allow="clipboard-write"></iframe>
+      </div>
+    </section>
+
+    <section class="quick-links">
+      <div>
+        <h3>📌 常用連結與快速進入方式</h3>
+        <p>記住這串超短網址 <strong>ryleaitch.github.io</strong>，在任何教室電腦打開瀏覽器輸入即可 3 秒進入！</p>
+      </div>
+      <div>
+        <a href="https://script.google.com/macros/s/AKfycbzHgBux3kTjUCZxENLgnDofyH0QBEH1ykQNt8fhlqcvl5Vae_OygtpP65BtM-7IobaF/exec">直達完整互動複習站 →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>Ryle's English Hub｜建利英語互動複習站</div>
+    <div style="margin-top:6px;">
+      <a href="https://script.google.com/macros/s/AKfycbzHgBux3kTjUCZxENLgnDofyH0QBEH1ykQNt8fhlqcvl5Vae_OygtpP65BtM-7IobaF/exec">互動複習站主頁</a>
+      &nbsp;·&nbsp;
+      <a href="https://sites.google.com/view/jianlienglishclass" target="_blank" rel="noopener">Google Sites 課程首頁</a>
+    </div>
+  </footer>
+
+  <script>
+    const HUB_URL = 'https://script.google.com/macros/s/AKfycbzHgBux3kTjUCZxENLgnDofyH0QBEH1ykQNt8fhlqcvl5Vae_OygtpP65BtM-7IobaF/exec';
+    function toggleEmbeddedHub() {
+      const wrap = document.getElementById('live-frame-wrap');
+      const frame = document.getElementById('live-frame');
+      const btn = document.getElementById('toggle-embed-btn');
+      const isOpen = wrap.style.display === 'block';
+      if (isOpen) {
+        wrap.style.display = 'none';
+        btn.textContent = '🖥️ 在本頁直接展開複習站';
+      } else {
+        if (!frame.src) frame.src = HUB_URL;
+        wrap.style.display = 'block';
+        btn.textContent = '▲ 收合預覽視窗';
+      }
+    }
+  </script>
+</body>
+</html>
